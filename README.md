@@ -12,7 +12,7 @@ FitMetrics is designed with your privacy in mind. We prioritize local processing
 
 * **Health & Biometric Inputs:** To calculate your BMI, BMR, TDEE, Ideal Weight, and Personalized Diet Charts, the app requires inputs such as your **age, gender, height, weight, activity level, and fitness goals**.
 * **Local Storage:** These inputs and your app preferences (such as language selection and dark/light theme mode) are stored **locally on your device** using secure local storage (`SharedPreferences`).
-* ** Personally Identifiable Information (PII):** We **do not** collect, store, or transmit any personally identifiable information such as your name, email address, phone number, or precise location to any external servers.
+* **Personal Identifiable Information (PII):** We **do not** collect, store, or transmit any personally identifiable information such as your name, email address, phone number, or precise location to any external servers.
 
 ---
 
